@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git add -f *)",
+      "Bash(git add --force *)",
+      "Bash(git add research*)",
+      "Bash(git add TO-CHECK*)",
+      "Bash(git push *)",
+      "Bash(git push)"
+    ]
+  }
+}

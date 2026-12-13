@@ -1,0 +1,13 @@
+# Private security research: leads, draft reports, reproducers.
+# Everything under research/ stays local; only its README is tracked.
+research/*
+!research/README.md
+# Belt and braces: a lead file anywhere else is never tracked either.
+TO-CHECK*.md
+!templates/TO-CHECK.template.md
+
+# Read-only upstream source checkouts.
+references/
+
+# IDE files.
+.idea/
